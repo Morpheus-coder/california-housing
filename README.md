@@ -30,4 +30,4 @@ Các mô hình được đánh giá trên tập Test (20% dữ liệu) sử dụ
 ## ⚙️ 3. Hướng dẫn chạy dự án (Getting Started)
 1. Clone repository này về máy:
    ```bash
-   git clone [https://github.com/TEN_GITHUB_CUA_BAN/house-price-prediction.git](https://github.com/TEN_GITHUB_CUA_BAN/house-price-prediction.git)
+   git clone [https://github.com/Morpheus-coder/california-housing.git](https://github.com/Morpheus-coder/california-housing.git)
